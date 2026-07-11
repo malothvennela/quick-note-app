@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Note App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="note-box">
+      <h1>Quick Note App</h1>
+
+      <label for="noteInput">Enter Note</label>
+      <textarea id="noteInput" rows="4" placeholder="Write your note here..."></textarea>
+
+      <button id="saveBtn" type="button">Save</button>
+      <p id="message" class="message"></p>
+    </section>
+
+    <section class="notes-section">
+      <h2>My Notes</h2>
+      <ul id="notesList"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
